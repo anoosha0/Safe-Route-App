@@ -1,0 +1,35 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Saferoute" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Saferoute" parent="Base.Theme.Saferoute">
+        <item name="android:windowBackground">@color/pink_background</item>
+        <item name="android:colorBackground">@color/pink_background</item>
+        <item name="colorPrimary">@color/pink_primary</item>
+        <item name="colorOnPrimary">@color/pink_on_primary</item>
+        <item name="android:textColor">@color/pink_text_primary</item>
+        <item name="buttonStyle">@style/PinkButton</item>
+    </style>
+
+    <style name="PinkButton" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/pink_surface</item>
+        <item name="android:textColor">@color/pink_text_secondary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:elevation">4dp</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+
+    <style name="FeatureButton" parent="PinkButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:backgroundTint">@color/pink_button_background</item>
+    </style>
+</resources>
